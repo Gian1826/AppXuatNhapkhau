@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/anhnen"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:weightSum="100"
+    tools:context=".DangNhap">
+    <LinearLayout
+        android:layout_weight="10"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="5dp">
+        <ImageView
+            android:layout_gravity="center"
+            android:src="@drawable/logolog2"
+            android:layout_width="170dp"
+            android:layout_height="170dp"></ImageView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="350sp"
+        android:layout_height="198dp"
+        android:layout_gravity="center"
+        android:layout_weight="70"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Đăng nhập"
+            android:textSize="30sp"
+            android:textStyle="bold"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Vui lòng đăng nhập để tiếp tục"
+            android:textSize="20sp"></TextView>
+
+        <EditText
+            android:id="@+id/edtTenDangNhap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40sp"
+            android:hint="Tên đăng nhập"></EditText>
+
+        <EditText
+            android:id="@+id/edtMatKhau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Mật khẩu"></EditText>
+
+        <RadioButton
+            android:layout_marginTop="10sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ghi nhớ đăng nhập"
+            android:textSize="15sp"></RadioButton>
+
+        <Button
+            android:id="@+id/btnDangNhap"
+            android:backgroundTint="#1677FF"
+            android:text="Đăng nhập"
+            android:layout_marginTop="10sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></Button>
+        <Button
+            android:id="@+id/btnQuenMatKhau"
+            android:backgroundTint="#1677FF"
+            android:text="Quên mật khẩu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></Button>
+        <TextView
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:text="----------Chưa có tài khoản?----------"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></TextView>
+        <Button
+            android:id="@+id/btnDangKy"
+            android:backgroundTint="#1677FF"
+            android:text="Đăng ký"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></Button>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/itTrangChu"
+            android:title="Trang chủ">
+        </item>
+        <item
+            android:id="@+id/itDonHang"
+            android:title="Đơn hàng">
+        </item>
+        <item
+            android:id="@+id/itBaoCao"
+            android:title="Báo Cáo">
+        </item>
+        <item
+            android:id="@+id/itCaNhan"
+            android:title="Cá Nhân">
+        </item>
+    </group>
+</menu>

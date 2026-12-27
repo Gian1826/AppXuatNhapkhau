@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/anhnen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:weightSum="50">
+
+    <LinearLayout
+        android:layout_weight="45"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:src="@drawable/logolog2"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null" />
+
+        <TextView
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:text="Kết nối toàn cầu, Quản lý dễ dàng"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_weight="5"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:padding="0dp">
+
+        <Button
+            android:id="@+id/btnBatDau"
+            android:backgroundTint="#1677FF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:text="Bắt đầu"
+            android:layout_gravity="center"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>
