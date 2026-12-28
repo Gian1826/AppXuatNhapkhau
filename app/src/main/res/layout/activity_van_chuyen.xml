@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Theo Dõi Vận Chuyển"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/tvMaDonHang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:gravity="center"
+            tools:text="Đơn hàng #NK2026015"/>
+
+        <TextView
+            android:id="@+id/tvMaVanDon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            tools:text="Mã vận đơn: VN123456789"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="20dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TRẠNG THÁI VẬN CHUYỂN"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDaGuiHang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="20dp"
+            android:textColor="#173550"
+            tools:textColor="#16803C"
+            tools:text="✓   Đã gửi hàng"/>
+
+        <TextView
+            android:id="@+id/tvDangVanChuyen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#173550"
+            tools:textColor="#1558C9"
+            tools:text="●   Đang vận chuyển"/>
+
+        <TextView
+            android:id="@+id/tvDaDenNoi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#173550"
+            tools:textColor="#666666"
+            tools:text="○   Đã đến nơi"/>
+
+        <TextView
+            android:id="@+id/tvGiaoThanhCong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#173550"
+            tools:textColor="#666666"
+            tools:text="○   Giao hàng thành công"/>
+
+        <!-- Đường kẻ ngang -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="24dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THÔNG TIN VẬN CHUYỂN"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDonVi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="18dp"
+            tools:text="Đơn vị: Viettel Post"/>
+
+        <TextView
+            android:id="@+id/tvNoiGui"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="16dp"
+            tools:text="Nơi gửi: Hà Nội"/>
+
+        <TextView
+            android:id="@+id/tvNoiNhan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="16dp"
+            tools:text="Nơi nhận: TP.HCM"/>
+
+        <TextView
+            android:id="@+id/tvCapNhat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="16dp"
+            tools:text="Cập nhật: 16/12/2026 14:30"/>
+
+        <!-- Đường kẻ ngang -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="24dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnQuayLai"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="Quay lại"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1558C9"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+
+</ScrollView>

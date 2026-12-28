@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chi tiết đơn hàng"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/tvMaDon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:gravity="center"
+            android:padding="12dp"
+            tools:text="#NK2026015 · Đang vận chuyển"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="12dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THÔNG TIN ĐƠN HÀNG"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvLoaiDon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginTop="18dp"
+            android:layout_marginStart="12dp"
+            tools:text="Loại đơn: Nhập khẩu"/>
+
+        <TextView
+            android:id="@+id/tvNgayTao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="12dp"
+            tools:text="Ngày tạo: 15/12/2026"/>
+
+        <TextView
+            android:id="@+id/tvKhachHang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="12dp"
+            tools:text="Khách hàng: Công ty ABC"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="24dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THÔNG TIN SẢN PHẨM"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvSanPham"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginTop="18dp"
+            android:layout_marginStart="12dp"
+            tools:text="Sản phẩm: Laptop"/>
+
+        <TextView
+            android:id="@+id/tvSoLuong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#173550"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="12dp"
+            tools:text="Số lượng: 100"/>
+
+        <TextView
+            android:id="@+id/tvTongGiaTri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#1558C9"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="12dp"
+            tools:text="Tổng giá trị: 12.500 USD"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3EB"
+            android:layout_marginTop="24dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnTheoDoi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="Theo dõi vận chuyển"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1558C9"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnQuayLai"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:text="Quay lại"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1558C9"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+
+</ScrollView>

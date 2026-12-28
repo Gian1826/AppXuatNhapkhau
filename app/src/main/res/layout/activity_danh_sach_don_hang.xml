@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đơn hàng"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1558C9"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/edtTim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tìm theo mã đơn"
+        android:textSize="16sp"
+        android:textColor="#173550"
+        android:textColorHint="#496477"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:layout_marginBottom="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgLoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="10dp">
+
+        <RadioButton
+            android:id="@+id/rbTatCa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tất cả"
+            android:textColor="#173550"
+            android:buttonTint="#1558C9"
+            android:checked="true"
+            android:layout_marginEnd="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbNhap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nhập"
+            android:textColor="#173550"
+            android:buttonTint="#1558C9"
+            android:layout_marginEnd="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbXuat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xuất"
+            android:textColor="#173550"
+            android:buttonTint="#1558C9"/>
+
+    </RadioGroup>
+    <ListView
+        android:id="@+id/lvDonHang"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#DCE3EB"
+        android:dividerHeight="1dp"/>
+
+    <Button
+        android:id="@+id/btnVeTrangChu"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Về trang chủ"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1558C9"
+        android:textAllCaps="false"/>
+</LinearLayout>
