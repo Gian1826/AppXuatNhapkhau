@@ -36,6 +36,16 @@
             android:name=".ManHinhChao"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".DanhSachDonHang"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChiTietDonHang"
+            android:exported="false" />
+        <activity
+            android:name=".VanChuyen"
+            android:exported="false" />
     </application>
 
 </manifest>
